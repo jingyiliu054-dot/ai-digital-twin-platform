@@ -2,6 +2,8 @@
 
 AI Agent-driven low-altitude collaborative operation platform based on digital twin technology.
 
+---
+
 ## Features
 
 - AI task generation
@@ -11,27 +13,28 @@ AI Agent-driven low-altitude collaborative operation platform based on digital t
 - Conflict detection
 - Flight path planning
 
+---
+
 ## Tech Stack
 
 - React
 - FastAPI
 - Three.js
-- ECharts
 - Python
 - AI Agent
 
-## System Architecture
+---
 
-Coming soon...
+## System Preview
 
-## Demo
+<img width="1266" height="697" alt="8144ac2e789a938f8bfcbed8b0869df" src="https://github.com/user-attachments/assets/621fca16-a283-4a06-b162-b7dda38ef5ba" />
 
-Coming soon...
 
-## Screenshots
+---
 
-Coming soon...
+## Project Status
 
+Under active development.
 ## Project Status
 
 Under active development.
